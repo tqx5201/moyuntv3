@@ -1,8 +1,8 @@
 name: auto-update
 
 on:
-  schedule:
-    - cron: '0 */12 * * *'  # 每隔6小时执行一次
+  #schedule:
+    #- cron: '0 */12 * * *'  # 每隔6小时执行一次
   workflow_dispatch:
 
 jobs:
